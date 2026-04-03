@@ -1,0 +1,8 @@
+[project]
+name = "amz-freight-bidding-agent-langgraph"
+version = "0.1.0"
+description = "Freight bidding agent MVP built with Python, FastAPI, and LangGraph"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

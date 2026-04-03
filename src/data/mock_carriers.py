@@ -1,0 +1,38 @@
+MOCK_CARRIERS = [
+    {
+        "name": "NorthStar Freight",
+        "base_rate_multiplier": 1.05,
+        "max_weight_kg": 1000,
+        "supported_cargo_types": ["general", "fragile"],
+        "transit_days": 3,
+        "latency_seconds": 0.5,
+        "timeout_prone": False,
+    },
+    {
+        "name": "BlueRail Logistics",
+        "base_rate_multiplier": 1.12,
+        "max_weight_kg": 5000,
+        "supported_cargo_types": ["general", "fragile", "hazardous"],
+        "transit_days": 5,
+        "latency_seconds": 0.9,
+        "timeout_prone": False,
+    },
+    {
+        "name": "RapidRoute Express",
+        "base_rate_multiplier": 1.35,
+        "max_weight_kg": 2500,
+        "supported_cargo_types": ["general", "fragile", "temperature_controlled"],
+        "transit_days": 2,
+        "latency_seconds": 0.3,
+        "timeout_prone": False,
+    },
+    {
+        "name": "Titan Cargo",
+        "base_rate_multiplier": 1.0,
+        "max_weight_kg": 8000,
+        "supported_cargo_types": ["general", "fragile", "hazardous", "temperature_controlled"],
+        "transit_days": 4,
+        "latency_seconds": 3.2,
+        "timeout_prone": True,
+    },
+]
