@@ -124,17 +124,6 @@ The current MVP picks the cheapest valid quote. A production version should also
 
 ---
 
-## Next things I would build
-
-1. free-text or email request parsing into structured shipment fields
-2. persistent quote history
-3. configurable pricing policy engine
-4. real provider integrations
-5. human approval and override steps
-6. ranking based on quote acceptance, reliability, and SLA outcomes
-
----
-
 ## Summary
 
 This MVP is intentionally focused. It shows a practical way to model the AMZ Prep freight quoting workflow as a Python + LangGraph application that is easy to understand now and easy to extend later.
