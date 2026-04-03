@@ -261,14 +261,3 @@ curl -X POST http://localhost:8000/api/quote \
   ]
 }
 ```
-
----
-
-## Next improvements
-
-- add real carrier API adapters
-- persist workflow state in Redis or Postgres
-- add retry policies for transient provider errors
-- ingest free-text or email freight requests
-- add human review for zero-quote or expensive cases
-- rank by reliability and SLA fit, not only lowest price
